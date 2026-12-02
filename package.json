@@ -1,0 +1,13 @@
+{
+  "name": "perf-audit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "chrome-launcher": "^1.2.3",
+    "exceljs": "^4.4.0",
+    "lighthouse": "^13.6.0"
+  }
+}

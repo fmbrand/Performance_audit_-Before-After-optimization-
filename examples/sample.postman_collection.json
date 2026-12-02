@@ -1,0 +1,12 @@
+{
+  "info": { "name": "Sample API", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" },
+  "variable": [{ "key": "baseUrl", "value": "https://jsonplaceholder.typicode.com" }],
+  "item": [
+    { "name": "Posts", "item": [
+      { "name": "List posts", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/posts" } } },
+      { "name": "Create post", "request": { "method": "POST", "url": { "raw": "{{baseUrl}}/posts" },
+        "body": { "mode": "raw", "raw": "{\"title\":\"t\",\"body\":\"b\",\"userId\":1}", "options": { "raw": { "language": "json" } } } } }
+    ]},
+    { "name": "Get user", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/users/1" } } }
+  ]
+}
